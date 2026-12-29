@@ -8,7 +8,7 @@
 | [Switchboard](https://github.com/Harris-py/agent-switchboard) | Runs Claude Code and Codex as one team, with shared context, failover and review | TypeScript, Node.js, MCP |
 | [hot-experts](https://github.com/Harris-py/hot-experts) | Runs large mixture-of-experts models on a 2019 Intel MacBook | C++, Vulkan, llama.cpp |
 | [GPIO Planner MCP](https://github.com/Harris-py/gpio-planner-mcp) | Plans Arduino and ESP32 wiring, generates firmware and simulates circuits | Python, MCP, ngspice |
-| [Zimma](https://github.com/Harris-py/zimma) | One shared emergency record for control rooms, ambulances and hospitals (hackathon prototype) | TypeScript, React Native, Supabase |
+| [Zimma](https://github.com/Harris-py/zimma) | One shared emergency record for control rooms, ambulances and hospitals (hackathon prototype) | TypeScript, React Native, PostgreSQL |
 | [USB Sanitizer](https://github.com/Harris-py/usb-sanitizer) | Raspberry Pi kiosk that scans a USB drive and copies cleaned files to another | Python, Flask, ClamAV, YARA |
 | [ESP32 Arcade](https://github.com/Harris-py/esp32-arcade) | Handheld console with six two-player games and wireless multiplayer | C++, ESP32, ESP-NOW |
 | [Carryover](https://github.com/Harris-py/carryover) | Local, searchable archive of AI chats | TypeScript, SQLite, MCP |
