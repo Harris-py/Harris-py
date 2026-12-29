@@ -3,24 +3,16 @@
 
 ### Projects
 
-Pictures and short films of all of these: **[harris-py.github.io](https://harris-py.github.io)**
+Watch the short films: **[harris-py.github.io](https://harris-py.github.io)**
 
-| Project | What it is | Built with |
-|---|---|---|
-| [Switchboard](https://github.com/Harris-py/agent-switchboard) | Runs Claude Code and Codex as one team, with shared context, failover and review | TypeScript, Node.js, MCP |
-| [hot-experts](https://github.com/Harris-py/hot-experts) | Runs large mixture-of-experts models on a 2019 Intel MacBook | C++, Vulkan, llama.cpp |
-| [GPIO Planner MCP](https://github.com/Harris-py/gpio-planner-mcp) | Plans Arduino and ESP32 wiring, generates firmware and simulates circuits | Python, MCP, ngspice |
-| [Zimma](https://github.com/Harris-py/zimma) | One shared emergency record for control rooms, ambulances and hospitals (hackathon prototype) | TypeScript, React Native, PostgreSQL |
-| [USB Sanitizer](https://github.com/Harris-py/usb-sanitizer) | Raspberry Pi kiosk that scans a USB drive and copies cleaned files to another | Python, Flask, ClamAV, YARA |
-| [ESP32 Arcade](https://github.com/Harris-py/esp32-arcade) | Handheld console with six two-player games and wireless multiplayer | C++, ESP32, ESP-NOW |
-| [Carryover](https://github.com/Harris-py/carryover) | Local, searchable archive of AI chats | TypeScript, SQLite, MCP |
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/Harris-py/zimma"><img src="https://harris-py.github.io/img/cover-zimma.webp" alt="Zimma"></a><br><b><a href="https://github.com/Harris-py/zimma">Zimma</a></b><br>Emergency help that starts even when nobody can call.</td><td width="50%" valign="top"><a href="https://github.com/Harris-py/emu8086-lab-studio-showcase"><img src="https://harris-py.github.io/img/cover-emu8086-lab-studio.webp" alt="EMU8086 Lab Studio"></a><br><b><a href="https://github.com/Harris-py/emu8086-lab-studio-showcase">EMU8086 Lab Studio</a></b><br>An editor, assembler and debugger for university assembly labs.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Harris-py/agent-switchboard"><img src="https://harris-py.github.io/img/cover-switchboard.webp" alt="Switchboard"></a><br><b><a href="https://github.com/Harris-py/agent-switchboard">Switchboard</a></b><br>Makes AI coding agents work as one team.</td><td width="50%" valign="top"><a href="https://github.com/Harris-py/hot-experts"><img src="https://harris-py.github.io/img/cover-hot-experts.webp" alt="hot-experts"></a><br><b><a href="https://github.com/Harris-py/hot-experts">hot-experts</a></b><br>Runs big AI models on a 2019 laptop.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Harris-py/oncovariant-showcase"><img src="https://harris-py.github.io/img/cover-oncovariant.webp" alt="OncoVariant AI"></a><br><b><a href="https://github.com/Harris-py/oncovariant-showcase">OncoVariant AI</a></b><br>A small model we trained, level with today's big AIs on one task.</td><td width="50%" valign="top"><a href="https://github.com/Harris-py/lab-report-studio-showcase"><img src="https://harris-py.github.io/img/cover-lab-report-studio.webp" alt="Lab Report Studio"></a><br><b><a href="https://github.com/Harris-py/lab-report-studio-showcase">Lab Report Studio</a></b><br>Runs the lab code and builds the finished report.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Harris-py/devfest-check-in-showcase"><img src="https://harris-py.github.io/img/cover-devfest-check-in.webp" alt="DevFest Check-in"></a><br><b><a href="https://github.com/Harris-py/devfest-check-in-showcase">DevFest Check-in</a></b><br>Event check-in that works without Wi-Fi.</td><td width="50%" valign="top"><a href="https://github.com/Harris-py/esp32-arcade"><img src="https://harris-py.github.io/img/cover-esp32-arcade.webp" alt="ESP32 Arcade"></a><br><b><a href="https://github.com/Harris-py/esp32-arcade">ESP32 Arcade</a></b><br>A handheld console with six two-player games.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Harris-py/gpio-planner-mcp"><img src="https://harris-py.github.io/img/cover-gpio-planner.webp" alt="GPIO Planner"></a><br><b><a href="https://github.com/Harris-py/gpio-planner-mcp">GPIO Planner</a></b><br>Picks the right pins for ESP32 and Arduino.</td><td width="50%" valign="top"><a href="https://github.com/Harris-py/usb-sanitizer"><img src="https://harris-py.github.io/img/cover-usb-sanitizer.webp" alt="USB Sanitizer"></a><br><b><a href="https://github.com/Harris-py/usb-sanitizer">USB Sanitizer</a></b><br>Cleans the files on an unknown USB drive.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Harris-py/laser-link-showcase"><img src="https://harris-py.github.io/img/cover-laser-link.webp" alt="Laser Link"></a><br><b><a href="https://github.com/Harris-py/laser-link-showcase">Laser Link</a></b><br>Sends music, text and Morse code on a laser beam.</td><td width="50%" valign="top"><a href="https://harris-py.github.io/projects/robots.html"><img src="https://harris-py.github.io/img/cover-robots.webp" alt="Drone and robots"></a><br><b><a href="https://harris-py.github.io/projects/robots.html">Drone and robots</a></b><br>A drone, a mapping car and line followers.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Harris-py/carryover"><img src="https://harris-py.github.io/img/cover-carryover.webp" alt="Carryover"></a><br><b><a href="https://github.com/Harris-py/carryover">Carryover</a></b><br>One private place for all your AI chats.</td></tr>
+</table>
 
-These have private source code, so the links show pictures only:
-
-| Project | What it is | Built with |
-|---|---|---|
-| [EMU8086 Lab Studio](https://github.com/Harris-py/emu8086-lab-studio-showcase) | Windows editor, assembler and debugger for 16-bit and 32-bit x86 labs | Rust, Win32, x86 Assembly |
-| [OncoVariant AI](https://github.com/Harris-py/oncovariant-showcase) | Predicts whether a cancer gene change is likely harmful (team of two, research only) | Python, LightGBM, QLoRA |
-| [Lab Report Studio](https://github.com/Harris-py/lab-report-studio-showcase) | Runs lab code and builds the formatted report | Python, FastAPI, Docker |
-| [DevFest Check-in](https://github.com/Harris-py/devfest-check-in-showcase) | QR check-in that keeps working offline | Rust, Cloudflare Workers, SQLite |
-| [Laser Link](https://github.com/Harris-py/laser-link-showcase) | Sends music, text and Morse code over a laser beam | C++, ESP32 |
+EMU8086 Lab Studio, OncoVariant AI, Lab Report Studio, DevFest Check-in and Laser Link have private code, so their links show pictures only.
